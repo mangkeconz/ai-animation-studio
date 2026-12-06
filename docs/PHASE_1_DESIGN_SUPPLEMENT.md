@@ -1,133 +1,53 @@
-# Phase 1 Design Supplement
+# Phase 1 Design Supplement — Finalized Decisions
 
-This addendum fills gaps in the existing starter documents without replacing them. It is a design proposal only: no dependencies are installed and no application features are implemented.
+This supplement records the approved architecture decisions for documentation consistency. It does not create an application or authorize dependency installation.
 
-## Proposed source and project layout
+## Approved foundation
 
-```text
-ai-animation-studio/
-├── docs/
-├── prompts/
-├── public/                     # App-bundled static resources only
-├── src/
-│   ├── app/                    # App shell, routing, composition
-│   ├── domain/                 # Project, scene, timeline, asset contracts
-│   ├── features/
-│   │   ├── assets/
-│   │   ├── characters/
-│   │   ├── environments/
-│   │   ├── story/
-│   │   ├── timeline/
-│   │   └── export/
-│   ├── infrastructure/
-│   │   ├── ai-providers/       # Provider-neutral interfaces and adapters
-│   │   ├── persistence/        # Project and asset IO
-│   │   └── rendering/          # Remotion/Three.js integration
-│   ├── shared/                 # Shared UI and utilities
-│   └── main.tsx
-├── tests/
-├── projects/                   # User data; exclude from source control
-└── package.json
-```
+- Frontend: React + TypeScript + Vite.
+- 3D viewport: Three.js through React Three Fiber and Drei.
+- Backend: local Node.js service bound to `127.0.0.1` by default.
+- Persistence: one versioned JSON project manifest plus binary assets in the project filesystem. SQLite is not needed for the foundation.
+- Blender: invoked only by the backend with an explicitly configured executable, `shell: false`, and allowlisted repository-owned operations.
+- `.blend` remains the editable source; `.glb` is the preview/delivery format.
+- AI provider integrations, Remotion, and FFmpeg are deferred.
 
-Each user project should be self-contained:
+See [ARCHITECTURE-HYBRID.md](ARCHITECTURE-HYBRID.md), [DATA-CONTRACTS.md](DATA-CONTRACTS.md), and [SECURITY-AND-SAFETY.md](SECURITY-AND-SAFETY.md) for the canonical detail.
+
+## Planned project data layout
+
+Repository-managed application assets and examples are distinct from user project data. Each user project, including its manifest, user assets, and render outputs, belongs outside the application bundle and source repository in an externally configurable location. No specific external location or default path has been selected.
 
 ```text
-<project>/
-├── project.json                # Versioned manifest and entity records
-├── assets/
-│   ├── characters/
-│   ├── environments/
-│   ├── animations/
-│   ├── audio/
-│   └── other/
-└── renders/
+<configured-user-data-location>/
+└── <project-folder>/
+    ├── project.json
+    ├── assets/
+    │   ├── characters/
+    │   ├── environments/
+    │   ├── animations/
+    │   └── other/
+    └── renders/
 ```
 
-Keep generated/user data outside `public/` and the application bundle. The eventual persistence boundary must support safe path handling, missing-asset reporting, and project relocation.
+This is a target layout, not a folder structure that currently exists. Project files remain external user data and must not be stored in the repository's application/example asset directories.
 
-## Story-to-MP4 data flow
+## Host verification record
 
-```text
-User story / brief
-        |
-        v
-AI provider adapter (optional) ---> Draft text / concepts / voice
-        |                                  |
-        +---------- user review <----------+
-                       |
-                       v
-            Story + storyboard records
-                       |
-                       v
-             Asset Manager <---- manual import / Blender
-                       |
-                       v
-       Scene Builder (characters + environment + camera)
-                       |
-                       v
-    Timeline (scene, animation, audio, subtitles, frames)
-                       |
-             validate references/paths
-                       |
-                       v
-          Three.js interactive preview
-                       |
-             user approves render
-                       |
-                       v
-         Remotion composition / render queue
-                       |
-                       v
-         FFmpeg encode (MP4, H.264, 1080x1920, 30 FPS)
-                       |
-                       v
-         Output file + render metadata / QA
-```
+On 2026-12-05, the development host reported Node.js 26.13.1, npm 11.20.0, Git 2.56.0.windows.4, system Python 3.12.10, and Blender 5.3.0 at `C:\Program Files\Blender Foundation\Blender 5.3\blender.exe`. Blender's embedded Python 3.13.13 imported `bpy`, and basic glTF import/export operators were available. `BLENDER_PATH` was not set at audit time.
 
-AI providers are optional and replaceable. Import, edit, preview, and export of locally available assets should remain possible when no provider is configured.
+These checks do not prove dependency compatibility, project integration, or a successful Blender export. No project scripts were run.
 
-## Planned dependencies and compatibility
+## Deferred choices and decision gates
 
-No versions are selected. Pin compatible versions together during the implementation milestone and confirm package peer dependencies against the chosen React version before installation.
+- **React/R3F/Drei version set — Phase 2B, before installing dependencies.** Select candidate React, React DOM, React Three Fiber, Drei, Three.js, and TypeScript versions as a compatible set. React Three Fiber major versions are tied to React major versions; prior guidance paired R3F v8 with React 18 and R3F v9 with React 19, but this is a version-specific snapshot, not a permanent guarantee. At selection time, verify the current official R3F compatibility guidance and inspect the declared `peerDependencies` for every candidate package, especially Drei against React, R3F, and Three.js. Stop before installation if peer ranges conflict or are ambiguous; record the chosen versions and evidence in the implementation decision.
+- **Third-party dependency license audit — Phase 2B before installation, then on dependency changes and before release.** Review the license and redistribution terms for every direct and transitive dependency in the proposed resolved dependency tree. Verify package metadata against the actual license text and notices; identify copyleft, attribution, source-disclosure, trademark, patent, and redistribution obligations where applicable. Maintain a third-party notices inventory with package name, version, license, source, and required notice/attribution. Recheck it whenever dependency resolution changes and include required notices in the eventual distribution. Do not install a candidate set until this review has no unresolved blockers.
+- **Remotion license and eligibility — Phase 9, before choosing or integrating a renderer.** Remotion is not selected. If it is considered, verify its current official license/pricing terms at that time, including individual/company eligibility, team size and seats, commercial use, use inside an automated rendering product or service, render volume, and distribution/deployment model. Record the applicable terms and obtain user approval before adoption; do not rely on historical pricing or eligibility summaries.
+- **Rendering performance/resources — Phase 9, before committing to a render architecture.** Define representative Windows 11 hardware and workload profiles. Measure CPU/GPU use, peak RAM and VRAM where relevant, disk space and throughput, and render duration for target resolution, frame rate, and clip lengths. Estimate output/intermediate storage. Evaluate preview-quality tiers, progress reporting, and cancellation behavior. Review benchmark results and limits before selecting Blender, Remotion, FFmpeg, or a split pipeline.
+- **Windows packaging and FFmpeg distribution — Phase 9 evaluation; Phase 10 release gate.** Do not select or bundle FFmpeg now. Before video export, compare user-provided versus bundled binaries; identify the exact Windows build/source and provenance; inspect its configuration and included codecs; review applicable FFmpeg LGPL/GPL obligations, codec patent/licensing concerns, and redistribution permissions. Decide Windows packaging only after the app runtime and renderer are known. Before release, approve the packaging/distribution model and include all required third-party notices; unresolved legal or provenance questions block distribution.
+- **AI provider integration — Phase 8, before implementing an adapter.** Evaluate provider terms, privacy/data retention, output rights, licensing, cost, and OS-backed secret storage. Keep provider support optional and require user review before generated content is accepted.
+- **Database adoption — only after the JSON/filesystem foundation is evaluated.** JSON manifests and project-relative files remain the approved initial choice. Reconsider SQLite only if measured query, transaction, or scale requirements cannot be met reasonably; document the need and obtain approval before adding a database or migration.
+- **Runtime packaging — Phase 10, after the local web application foundation is verified.** Compare local web app and desktop packaging options against Windows support, update, filesystem, security, and distribution requirements; record the choice and review it before packaging work.
+- Keep the Mang Kecon name official but the visual reference/design in draft until separate user approval.
 
-| Component | Purpose | Compatibility / license assessment |
-|---|---|---|
-| React | UI and component model | Pairs naturally with Vite and React Three Fiber. MIT. |
-| TypeScript | Static typing for UI and domain contracts | Works with the proposed stack. Apache-2.0. |
-| Vite | Local development server and frontend build | Standard React/TypeScript tooling. MIT. |
-| Three.js | 3D scene, materials, camera, and rendering primitives | Core 3D runtime. MIT. |
-| React Three Fiber (`@react-three/fiber`) | React renderer for Three.js | Must pair its major version with React: current R3F docs say v8 with React 18 and v9 with React 19. MIT. |
-| Drei (`@react-three/drei`) | Reusable helpers for React Three Fiber | Pin a release compatible with the selected React/R3F majors; verify its peer dependencies. MIT. |
-| Remotion (`remotion`, `@remotion/*`) | Frame-based video composition and rendering | React-based and suitable for deterministic compositions, but confirm exact package/React compatibility and licensing category before adoption. Its official licensing page describes a free license for individuals and companies of up to 3 people; larger organizations and automated rendering products may require a paid license. |
-| Vitest | Unit and integration test runner | Fits Vite's configuration model. MIT. |
-| Blender | Authoring and exporting 3D assets | External desktop tool, not an app runtime dependency. Blender software is GPL-licensed; review distribution implications if bundling it. Exported assets have their own rights and must be tracked separately. |
-| FFmpeg | Encoding final MP4 output | External executable or separately packaged tool. Build configuration determines LGPL/GPL terms; codec patent and redistribution obligations may also apply. Select and audit a specific Windows build before shipping. |
-
-License labels above are a starting point, not legal advice. At implementation time, check the exact version's package metadata and license file, transitive dependency notices, provider terms, and the planned distribution model. Keep a third-party notices inventory. Remotion sources: [license and terms](https://www.remotion.dev/docs/license), [pricing and eligibility](https://www.remotion.dev/docs/license/pricing). R3F source: [introduction and React pairing](https://r3f.docs.pmnd.rs/getting-started/introduction).
-
-## Risks and decisions to resolve
-
-| Risk / open decision | Impact | Phase 1 mitigation or decision gate |
-|---|---|---|
-| Local browser app cannot freely read/write arbitrary folders or safely hold provider secrets | Breaks local-first projects and secure provider access | Before persistence or AI integration, choose a local host/bridge (or explicitly limit browser-only behavior); use OS secret storage and never expose keys to renderer code. |
-| React, R3F, Drei, and Remotion release compatibility | Install/build failures or runtime issues | Select compatible stable versions as a set; inspect peer dependencies and build a minimal integration spike before feature work. |
-| Remotion license category depends on team size and usage | Unexpected operating cost or restrictions | Determine creator seats, automated render volume, and commercial distribution; confirm eligibility with Remotion before shipping. |
-| AI-generated images do not constitute rigged 3D models | Character cannot be animated as expected | Treat generated images as concepts; define GLB/glTF import, rigging, and manual fallback workflows. |
-| Asset/provider rights and provenance are incomplete | Takedown or commercial-use risk | Record source, license, attribution, and provider terms for each imported/generated asset. |
-| Rendering 1080 × 1920 at 30 FPS is CPU/GPU and disk intensive | Slow exports, memory pressure, and large files | Add render estimates, progress/cancel behavior, staged preview quality, and output validation in rendering milestones. |
-| Windows executable packaging and FFmpeg build provenance | Installation, update, and redistribution problems | Select a supported packaging approach and audited FFmpeg build before distribution; document its notices and codecs. |
-| Project schema evolves | Older projects may fail to reopen | Version the manifest and define migration behavior before storing user projects. |
-
-## Suggested implementation sequence
-
-1. **Foundation:** decide app hosting/persistence and supported Windows versions; pin the React/toolchain versions; establish lint, type-check, tests, and CI.
-2. **Project and assets:** create/open/save versioned project manifests; import, validate, preview, and catalogue reusable assets.
-3. **3D workspace:** render a sample GLB character and environment; implement camera controls and manual asset fallback.
-4. **Story and scenes:** create scenes from user-authored storyboards; add and edit character/environment placements.
-5. **Timeline and audio:** arrange scene/animation/audio clips in frames; support narration, music, sound effects, and subtitle timing.
-6. **AI adapters:** add provider-neutral capabilities one at a time; secure credentials, surface errors, and require review before accepting generated content.
-7. **Preview and export:** integrate Remotion composition and audited FFmpeg encoding; validate output dimensions, frame rate, duration, and playable MP4.
-8. **Release readiness:** test project relocation/reopening, missing assets, provider-offline workflows, Windows packaging, licensing notices, and render performance.
-
-Each stage should have a review checkpoint before moving to the next. Dependency installation and application implementation require approval after Phase 1.
+These gates preserve the approved architecture and defer implementation choices; they do not authorize dependency installation, renderer selection, database adoption, or packaging. Follow phase order and review criteria in [IMPLEMENTATION-ROADMAP.md](IMPLEMENTATION-ROADMAP.md).

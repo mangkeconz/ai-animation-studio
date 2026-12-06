@@ -1,0 +1,36 @@
+{
+  "output": "C:\\Users\\Lenovo\\Projects\\ai-animation-studio\\characters\\main-character\\production\\source\\Mang_Kecon_Refined_v003.blend",
+  "source": "C:\\Users\\Lenovo\\Projects\\ai-animation-studio\\characters\\main-character\\production\\source\\Mang_Kecon_Refined_v002.blend",
+  "blender_version": "5.3.0",
+  "object_count": 105,
+  "mesh_count": 102,
+  "character_mesh_count": 64,
+  "laptop_prop_count": 37,
+  "collections": [
+    "Collection",
+    "Mang_Kecon_Character",
+    "Mang_Kecon_Environment",
+    "Mang_Kecon_Props"
+  ],
+  "character_dimensions_m": {
+    "width_x": 0.945,
+    "depth_y": 0.633,
+    "height_z": 1.915
+  },
+  "rear_hair_added": [
+    "Hair_Rear_Cap_Main",
+    "Hair_Rear_Layer_Upper",
+    "Hair_Rear_Layer_Middle",
+    "Hair_Rear_Layer_Lower",
+    "Hair_Rear_Left_Connector",
+    "Hair_Rear_Right_Connector",
+    "Hair_Rear_Step_Left",
+    "Hair_Rear_Step_Right"
+  ],
+  "renders": [
+    "C:\\Users\\Lenovo\\Projects\\ai-animation-studio\\characters\\main-character\\production\\renders\\refinement-v003\\front.png",
+    "C:\\Users\\Lenovo\\Projects\\ai-animation-studio\\characters\\main-character\\production\\renders\\refinement-v003\\side.png",
+    "C:\\Users\\Lenovo\\Projects\\ai-animation-studio\\characters\\main-character\\production\\renders\\refinement-v003\\opposite_side.png",
+    "C:\\Users\\Lenovo\\Projects\\ai-animation-studio\\characters\\main-character\\production\\renders\\refinement-v003\\back.png"
+  ]
+}

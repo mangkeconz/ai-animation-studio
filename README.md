@@ -1,35 +1,26 @@
-# AI Animation Studio — Starter Pack
+# AI Animation Studio
 
-Tujuan: menyiapkan fondasi proyek AI Animation Studio dengan gaya 3D Voxel / Pixel Art dan metode produksi Hybrid (AI Generator + Manual Editor).
+Studio animasi 3D voxel/pixel-art local-first dengan karakter utama Mang Kecon.
 
-## Lokasi proyek Windows
+> **Status:** dokumentasi dan aset desain saja. Aplikasi belum diimplementasikan; belum ada source code aplikasi, package manifest, atau dependency proyek.
 
-`C:\Users\Lenovo\Projects\ai-animation-studio`
+## Arsitektur yang disetujui
 
-> Paket ini berisi dokumen rancangan dan prompt untuk GitHub Copilot. Ini belum merupakan aplikasi yang sudah berjalan dan belum memasang dependency.
+- Frontend: React + TypeScript + Vite.
+- Viewport 3D: Three.js melalui React Three Fiber dan Drei.
+- Backend: Node.js lokal pada loopback (`127.0.0.1`).
+- Penyimpanan fondasi: manifest JSON berversi dan aset di filesystem; SQLite belum diperlukan.
+- Blender diakses oleh backend melalui executable yang dikonfigurasi eksplisit. `.blend` adalah sumber editable; `.glb` adalah preview/delivery.
+- Integrasi AI provider, Remotion, dan FFmpeg ditunda.
 
-## Cara memasang
+Detail kanonis: [arsitektur hybrid](docs/ARCHITECTURE-HYBRID.md), [kontrak data](docs/DATA-CONTRACTS.md), [keamanan](docs/SECURITY-AND-SAFETY.md), dan [roadmap](docs/IMPLEMENTATION-ROADMAP.md).
 
-1. Ekstrak seluruh isi ZIP ke:
-   `C:\Users\Lenovo\Projects\ai-animation-studio`
-2. Buka PowerShell:
-   ```powershell
-   cd "$HOME\Projects\ai-animation-studio"
-   code .
-   ```
-3. Buka GitHub Copilot Chat, pilih mode Agent.
-4. Salin prompt dari `prompts/PHASE-1-PLANNING.md`.
-5. Minta Copilot mengerjakan Tahap 1 dan berhenti setelah dokumen selesai.
-6. Periksa hasilnya sebelum menyetujui instalasi dependency atau implementasi.
+## Memulai
 
-## Keputusan proyek
+Repo ini belum menyediakan aplikasi untuk dijalankan. Untuk memeriksa dokumentasi dan riwayat desain, lihat [Phase 1 planning prompt](prompts/PHASE-1-PLANNING.md) dan [Phase 1 review prompt](prompts/PHASE-1-REVIEW-AND-PHASE-2-PLAN.md). Prompt tersebut adalah artefak perencanaan historis, bukan spesifikasi implementasi terbaru.
 
-- Gaya visual: 3D Voxel / Pixel Art.
-- Produksi: Hybrid — AI membantu ide, naskah, storyboard, konsep aset, dan suara; editor manual tetap mengendalikan hasil.
-- Target video: vertikal 9:16, 1080 × 1920, 30 FPS, MP4 H.264.
-- Prinsip: local-first, modular, reusable assets, provider-independent, secure API key handling, reproducible projects.
+## Karakter dan aset
 
-## Catatan
+Nama karakter **Mang Kecon** sudah ditetapkan. Desain visual dan lembar referensi masih draft dan belum disetujui sebagai model produksi. Ikuti [keputusan identitas](docs/CHARACTER_IDENTITY_DECISION.md), [character bible](docs/CHARACTER_BIBLE.md), dan [asset pipeline](docs/ASSET-PIPELINE-HYBRID.md).
 
-- Model 2D yang dihasilkan AI tidak otomatis menjadi model 3D rigged. Pembuatan/konversi model 3D dan rigging merupakan proses tersendiri.
-- Periksa lisensi dan ketentuan penggunaan Remotion serta provider AI sebelum distribusi atau penggunaan komersial.
+Target keluaran produk jangka panjang adalah video vertikal 9:16, 1080 × 1920, 30 FPS, MP4 H.264. Renderer dan encoder belum dipilih; jangan menganggap Remotion atau FFmpeg sudah menjadi dependency.
