@@ -1,0 +1,1 @@
+Jika Anda menambah sprite baru lagi di masa depan: cukup taruh file .png-nya di assets\elements\character_poses\, jalankan .\.venv\Scripts\python.exe scripts\scan_character_poses.py + scripts\clean_sprite_gaps.py, lalu jalankan /buat-vidio atau .\render_cerita.ps1 kapan saja Anda siap membuat video penuh!

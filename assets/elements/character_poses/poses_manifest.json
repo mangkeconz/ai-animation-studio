@@ -1,0 +1,81 @@
+{
+  "duduk_tanpa_meja": [
+    "char_duduk_01_bicara.png",
+    "char_duduk_02_ketik.png",
+    "char_duduk_03_senyum.png",
+    "char_duduk_04_jelaskan.png"
+  ],
+  "berdiri_bicara_presentasi": [
+    "pose_05_berdiri_sapa.png",
+    "pose_07_berdiri_tunjuk.png",
+    "pose_08_berdiri_senang.png",
+    "pose_09_berdiri_antusias.png",
+    "pose_10_berdiri_netral.png",
+    "pose_11_berdiri_bicara.png",
+    "mang_kecon_06_poses_desk_action_05.png",
+    "mang_kecon_06_poses_desk_action_06.png",
+    "mang_kecon_06_poses_desk_action_07.png",
+    "mang_kecon_06_poses_desk_action_08.png",
+    "mang_kecon_06_poses_desk_action_09.png"
+  ],
+  "ekspresi_kaget_berpikir": [
+    "pose_12_berdiri_kaget.png",
+    "mang_kecon_05_expressions_turn_01.png",
+    "mang_kecon_05_expressions_turn_02.png",
+    "mang_kecon_05_expressions_turn_03.png",
+    "mang_kecon_05_expressions_turn_04.png",
+    "mang_kecon_05_expressions_turn_05.png"
+  ],
+  "berjalan_kanan": [
+    "mang_kecon_02_side_right_walk_01.png",
+    "mang_kecon_02_side_right_walk_02.png",
+    "mang_kecon_02_side_right_walk_03.png",
+    "mang_kecon_02_side_right_walk_04.png",
+    "mang_kecon_02_side_right_walk_05.png",
+    "mang_kecon_02_side_right_walk_06.png",
+    "mang_kecon_02_side_right_walk_07.png",
+    "mang_kecon_02_side_right_walk_08.png",
+    "mang_kecon_02_side_right_walk_09.png",
+    "mang_kecon_02_side_right_walk_10.png",
+    "mang_kecon_02_side_right_walk_11.png"
+  ],
+  "berjalan_kiri": [
+    "mang_kecon_03_side_left_walk_01.png",
+    "mang_kecon_03_side_left_walk_02.png",
+    "mang_kecon_03_side_left_walk_03.png",
+    "mang_kecon_03_side_left_walk_04.png",
+    "mang_kecon_03_side_left_walk_05.png",
+    "mang_kecon_03_side_left_walk_06.png",
+    "mang_kecon_03_side_left_walk_07.png",
+    "mang_kecon_03_side_left_walk_08.png",
+    "mang_kecon_03_side_left_walk_09.png",
+    "mang_kecon_03_side_left_walk_10.png",
+    "mang_kecon_03_side_left_walk_11.png"
+  ],
+  "berjalan_depan": [
+    "mang_kecon_01_front_walk_01.png",
+    "mang_kecon_01_front_walk_02.png",
+    "mang_kecon_01_front_walk_03.png",
+    "mang_kecon_01_front_walk_04.png",
+    "mang_kecon_01_front_walk_05.png",
+    "mang_kecon_01_front_walk_06.png",
+    "mang_kecon_01_front_walk_07.png",
+    "mang_kecon_01_front_walk_08.png",
+    "mang_kecon_01_front_walk_09.png",
+    "mang_kecon_01_front_walk_10.png",
+    "mang_kecon_01_front_walk_11.png"
+  ],
+  "menghadap_belakang_idle": [
+    "mang_kecon_04_back_and_idle_01.png",
+    "mang_kecon_04_back_and_idle_02.png",
+    "mang_kecon_04_back_and_idle_03.png",
+    "mang_kecon_04_back_and_idle_04.png",
+    "mang_kecon_04_back_and_idle_05.png",
+    "mang_kecon_04_back_and_idle_06.png",
+    "mang_kecon_04_back_and_idle_07.png",
+    "mang_kecon_04_back_and_idle_08.png",
+    "mang_kecon_04_back_and_idle_09.png",
+    "mang_kecon_04_back_and_idle_10.png",
+    "mang_kecon_04_back_and_idle_11.png"
+  ]
+}

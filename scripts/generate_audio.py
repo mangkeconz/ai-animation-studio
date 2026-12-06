@@ -27,35 +27,45 @@ with open(source_path, "r", encoding="utf-8-sig") as f:
 judul_utama = "MANG KECON STORY"
 babak_list = []
 narasi_bersih = []
-current_babak = "PEMBUKA"
 
 for line in raw_lines:
     s = line.strip()
     if not s:
         continue
-    # Deteksi Judul Utama (# JUDUL) -> tidak dibaca suara, dipakai untuk header
     if s.startswith("#"):
         judul_utama = re.sub(r'^#+\s*', '', s).strip()
         continue
-    # Deteksi Penanda Babak (**[0–8 detik] — PEMBUKA**) -> tidak dibaca suara, dipakai untuk UI Card
-    m_babak = re.match(r'^\*+\s*\[.*?\]\s*[—\-–:]+\s*(.+?)\*+$', s)
+    # Tangkap rentang waktu & judul babak, misal: **[0–8 detik] — PEMBUKA**
+    m_babak = re.match(r'^\*+\s*\[(\d+)\s*[–\-]\s*(\d+)\s*detik\]\s*[—\-–:]+\s*(.+?)\*+$', s, re.IGNORECASE)
     if m_babak:
-        current_babak = m_babak.group(1).strip()
-        babak_list.append(current_babak)
+        babak_list.append({
+            "start": float(m_babak.group(1)),
+            "end": float(m_babak.group(2)),
+            "title": m_babak.group(3).strip()
+        })
         continue
-    # Bersihkan sisa format markdown (** atau *) agar tidak terbaca sebagai kata "bintang"
+    # Tangkap penanda babak tanpa angka detik jika ada
+    m_babak_simple = re.match(r'^\*+\s*\[.*?\]\s*[—\-–:]+\s*(.+?)\*+$', s)
+    if m_babak_simple:
+        prev_end = babak_list[-1]["end"] if babak_list else 0.0
+        babak_list.append({
+            "start": prev_end,
+            "end": prev_end + 10.0,
+            "title": m_babak_simple.group(1).strip()
+        })
+        continue
+
     clean_line = re.sub(r'\*+', '', s).strip()
     if clean_line:
         narasi_bersih.append(clean_line)
 
 teks_final = "\n".join(narasi_bersih)
 
-# Simpan metadata struktur babak untuk dipakai kartu UI visual
 meta_path = os.path.join(AUDIO_DIR, "struktur_babak.json")
 with open(meta_path, "w", encoding="utf-8") as mf:
     json.dump({
         "judul_utama": judul_utama,
-        "babak": babak_list if babak_list else ["PEMBUKA", "INTI CERITA", "PENUTUP"],
+        "babak": babak_list if babak_list else [{"start": 0.0, "end": 999.0, "title": "CERITA UTAMA"}],
         "kalimat": narasi_bersih
     }, mf, ensure_ascii=False, indent=2)
 
@@ -64,9 +74,6 @@ out_srt = os.path.join(AUDIO_DIR, "narasi.srt")
 for old_f in [out_mp3, out_srt]:
     if os.path.exists(old_f):
         os.remove(old_f)
-
-print(f"[OK] Membaca narasi dari: {source_path}")
-print(f"[OK] Judul: {judul_utama} | Total Babak: {len(babak_list)} | Total Kalimat Narasi: {len(narasi_bersih)}")
 
 async def generate():
     communicate = edge_tts.Communicate(teks_final, cfg.get("voice", "id-ID-ArdiNeural"))
@@ -82,4 +89,4 @@ async def generate():
         srt_file.write(submaker.get_srt())
 
 asyncio.run(generate())
-print("[OK] narasi.mp3 dan narasi.srt baru berhasil dibuat tanpa membacakan tag waktu/markdown!")
+print(f"[OK] Audio & SRT berhasil dibuat dari {source_path} ({len(babak_list)} babak terdeteksi).")

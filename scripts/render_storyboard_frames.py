@@ -9,9 +9,13 @@ with open(r"C:\Users\Lenovo\Projects\animasi-ai-mang-kecon\config.json", "r", en
     cfg = json.load(f)
 
 BASE_DIR = cfg["project_dir"]
+POSE_DIR = cfg["default_sprite_dir"]
+PROP_DIR = cfg["default_props_dir"]
+BG_DIR = cfg["default_bg_dir"]
 TEMP_DIR = os.path.join(BASE_DIR, "render", "temp")
 SRT_PATH = os.path.join(BASE_DIR, "audio", "narasi.srt")
 META_PATH = os.path.join(BASE_DIR, "audio", "struktur_babak.json")
+MANIFEST_PATH = os.path.join(POSE_DIR, "poses_manifest.json")
 os.makedirs(TEMP_DIR, exist_ok=True)
 
 def get_font(size, bold=True):
@@ -49,20 +53,48 @@ def parse_srt(srt_path):
                 })
     return entries
 
-def clean_phrase(text, max_len=34):
-    t = re.sub(r'[.,!?"]+$', '', text.strip())
+def summarize_point(text, max_len=28):
+    t = re.sub(r'[.,!?":;]+$', '', text.strip())
     if len(t) <= max_len:
         return t
-    cut = t[:max_len].rsplit(' ', 1)[0]
-    return cut if len(cut) > 10 else t[:max_len]
+    words = t.split()
+    out = []
+    for w in words:
+        if len(" ".join(out + [w])) <= max_len:
+            out.append(w)
+        else:
+            break
+    stop_tail = {"dan", "atau", "yang", "untuk", "dengan", "dari", "di", "ke", "pada", "satu", "oleh"}
+    while len(out) > 2 and out[-1].lower() in stop_tail:
+        out.pop()
+    return " ".join(out)
 
 def make_dynamic_pill(babak_title):
     pill = Image.new("RGBA", (820, 84), (0, 0, 0, 0))
     d = ImageDraw.Draw(pill)
     draw_rounded_box(d, [10, 10, 810, 74], 32, fill=(25, 30, 42, 245), outline=(255, 255, 255, 90), width=2)
-    label = clean_phrase(babak_title, 38).upper()
+    label = summarize_point(babak_title, 38).upper()
     d.text((410, 42), label, fill=(255, 255, 255, 255), font=get_font(26, True), anchor="mm")
     return pill
+
+def make_dynamic_easel(babak_title, highlight_phrase):
+    board = Image.new("RGBA", (440, 520), (0, 0, 0, 0))
+    d = ImageDraw.Draw(board)
+    d.line([(130, 320), (95, 515)], fill=(45, 52, 68, 255), width=14)
+    d.line([(310, 320), (345, 515)], fill=(45, 52, 68, 255), width=14)
+    draw_rounded_box(d, [20, 20, 420, 340], 22, fill=(255, 255, 255, 255), outline=(45, 55, 80, 255), width=10)
+    draw_rounded_box(d, [42, 42, 398, 92], 12, fill=(30, 58, 138, 255))
+    d.text((220, 67), summarize_point(babak_title, 22).upper(), fill=(255, 255, 255, 255), font=get_font(20, True), anchor="mm")
+
+    lines = textwrap.wrap(summarize_point(highlight_phrase, 54), width=20)[:3]
+    for idx, ln in enumerate(lines):
+        y_pos = 135 + idx * 42
+        d.text((220, y_pos), ln, fill=(30, 41, 59, 255), font=get_font(23, True), anchor="mm")
+
+    colors = [(59, 130, 246, 255), (34, 197, 94, 255), (245, 158, 11, 255)]
+    for i, c in enumerate(colors):
+        draw_rounded_box(d, [65 + i*108, 275, 155 + i*108, 305], 8, fill=c)
+    return board
 
 def make_dynamic_window_card(judul_utama, babak_title, poin_list, active_idx):
     win = Image.new("RGBA", (920, 500), (0, 0, 0, 0))
@@ -73,10 +105,8 @@ def make_dynamic_window_card(judul_utama, babak_title, poin_list, active_idx):
     for idx, col in enumerate([(255, 95, 86, 255), (255, 189, 46, 255), (39, 201, 63, 255)]):
         d.ellipse([36 + idx*28, 31, 54 + idx*28, 49], fill=col)
 
-    # Judul utama cerita di bar atas window
-    d.text((460, 40), clean_phrase(judul_utama, 44).upper(), fill=(71, 85, 105, 255), font=get_font(20, True), anchor="mm")
+    d.text((460, 40), summarize_point(judul_utama, 44).upper(), fill=(71, 85, 105, 255), font=get_font(20, True), anchor="mm")
 
-    # Panel kiri: Nama Babak Aktif (misal: PEMBUKA, AI MULAI MEMIMPIN, dll.)
     draw_rounded_box(d, [42, 92, 405, 440], 20, fill=(245, 249, 255, 255), outline=(220, 230, 245, 255), width=3)
     babak_lines = textwrap.wrap(babak_title.upper(), width=15)
     start_by = 195 if len(babak_lines) == 1 else 172
@@ -86,7 +116,6 @@ def make_dynamic_window_card(judul_utama, babak_title, poin_list, active_idx):
     draw_rounded_box(d, [70, 325, 377, 382], 14, fill=(34, 197, 94, 255))
     d.text((223, 353), "MANG KECON", fill=(255, 255, 255, 255), font=get_font(22, True), anchor="mm")
 
-    # Panel kanan: Poin Cerita yang sedang dibahas
     for row in range(min(3, len(poin_list))):
         y0 = 100 + row * 112
         is_curr = (row == active_idx)
@@ -96,7 +125,7 @@ def make_dynamic_window_card(judul_utama, babak_title, poin_list, active_idx):
         circle_c = (34, 197, 94, 255) if row <= active_idx else (148, 163, 184, 255)
         d.ellipse([452, y0 + 26, 492, y0 + 66], fill=circle_c)
         d.line([(463, y0 + 46), (470, y0 + 54), (482, y0 + 38)], fill=(255, 255, 255, 255), width=4)
-        short_p = clean_phrase(poin_list[row], 27)
+        short_p = summarize_point(poin_list[row], 27)
         d.text((510, y0 + 46), short_p, fill=(30, 41, 59, 255), font=get_font(23, True), anchor="lm")
     return win
 
@@ -148,50 +177,58 @@ def make_karaoke_subtitle(text, progress_ratio):
             word_counter += 1
     return sub
 
+def load_scaled(path, max_w, max_h):
+    img = Image.open(path).convert("RGBA")
+    scale = min(max_w / img.width, max_h / img.height)
+    return img.resize((int(img.width * scale), int(img.height * scale)), Image.Resampling.NEAREST)
+
 def main():
     fps = cfg["fps"]
     srt_entries = parse_srt(SRT_PATH)
     if not srt_entries:
         raise RuntimeError("File narasi.srt kosong atau tidak ditemukan.")
 
-    meta = {"judul_utama": "MANG KECON STORY", "babak": ["PEMBUKA", "INTI CERITA", "PENUTUP"]}
+    meta = {"judul_utama": "MANG KECON STORY", "babak": [{"start": 0.0, "end": 60.0, "title": "CERITA UTAMA"}]}
     if os.path.exists(META_PATH):
         with open(META_PATH, "r", encoding="utf-8") as mf:
             meta = json.load(mf)
 
+    with open(MANIFEST_PATH, "r", encoding="utf-8") as pf:
+        manifest = json.load(pf)
+
     judul_utama = meta.get("judul_utama", "MANG KECON STORY")
-    babak_list = meta.get("babak") or ["PEMBUKA"]
+    babak_list = meta.get("babak") or [{"start": 0.0, "end": 60.0, "title": "CERITA UTAMA"}]
 
     total_sec = srt_entries[-1]["end"] + 0.6
     total_frames = int(math.ceil(total_sec * fps))
+    meta_max_end = max([b.get("end", 60.0) for b in babak_list]) or 60.0
+    time_scale = total_sec / meta_max_end if meta_max_end > 0 else 1.0
 
     bgs = [
-        Image.open(os.path.join(cfg["default_bg_dir"], "bg_studio_siang.png")).convert("RGBA"),
-        Image.open(os.path.join(cfg["default_bg_dir"], "bg_studio_biru.png")).convert("RGBA"),
-        Image.open(os.path.join(cfg["default_bg_dir"], "bg_studio_malam.png")).convert("RGBA"),
+        Image.open(os.path.join(BG_DIR, "bg_studio_siang.png")).convert("RGBA"),
+        Image.open(os.path.join(BG_DIR, "bg_studio_biru.png")).convert("RGBA"),
+        Image.open(os.path.join(BG_DIR, "bg_studio_malam.png")).convert("RGBA"),
     ]
-    plant = Image.open(os.path.join(cfg["default_props_dir"], "prop_tanaman_hias.png")).convert("RGBA")
-    
-    pose_names = [
-        "pose_01_meja_bicara.png",
-        "pose_03_meja_senyum.png",
-        "pose_04_meja_jelaskan.png",
-        "pose_02_meja_ketik.png",
-    ]
-    char_poses = []
-    for p in pose_names:
-        fp = os.path.join(cfg["default_sprite_dir"], p)
-        if os.path.exists(fp):
-            img = Image.open(fp).convert("RGBA")
-            scale = min(880 / img.width, 680 / img.height)
-            char_poses.append(img.resize((int(img.width * scale), int(img.height * scale)), Image.Resampling.NEAREST))
+    plant = Image.open(os.path.join(PROP_DIR, "prop_tanaman_hias.png")).convert("RGBA")
+    static_desk = Image.open(os.path.join(PROP_DIR, "prop_meja_dan_laptop_statis.png")).convert("RGBA")
+
+    # Muat seluruh kelompok pose dari manifest
+    char_duduk = [load_scaled(os.path.join(POSE_DIR, f), 540, 660) for f in manifest["duduk_tanpa_meja"]]
+    stand_presentasi = [load_scaled(os.path.join(POSE_DIR, f), 520, 650) for f in manifest["berdiri_bicara_presentasi"]]
+    stand_ekspresi = [load_scaled(os.path.join(POSE_DIR, f), 520, 650) for f in manifest["ekspresi_kaget_berpikir"]]
+    walk_right = [load_scaled(os.path.join(POSE_DIR, f), 520, 650) for f in manifest["berjalan_kanan"]]
+    walk_left = [load_scaled(os.path.join(POSE_DIR, f), 520, 650) for f in manifest["berjalan_kiri"]]
 
     all_phrases = [e["text"] for e in srt_entries]
     cached_seg_idx = -1
+    cached_babak_idx = -1
     cached_pill = None
     cached_win = None
+    cached_easel = None
+    babak_start_frame = 1
+    FLOOR_Y = 1455
 
-    print(f"Merender {total_frames} frame ({total_sec:.1f} detik)...")
+    print(f"Merender {total_frames} frame ({total_sec:.1f} dtk) menggunakan 80 sprite terklasifikasi...")
 
     for frame in range(1, total_frames + 1):
         t = (frame - 1) / fps
@@ -210,34 +247,71 @@ def main():
             else:
                 seg_idx = len(srt_entries) - 1
 
-        # Petakan segmen SRT ke babak cerita secara proporsional
-        babak_idx = min(len(babak_list) - 1, int((seg_idx / max(1, len(srt_entries))) * len(babak_list)))
-        babak_aktif = babak_list[babak_idx]
+        scaled_t = t / time_scale
+        babak_idx = 0
+        for bi, b_info in enumerate(babak_list):
+            if scaled_t >= b_info["start"]:
+                babak_idx = bi
 
+        if babak_idx != cached_babak_idx:
+            cached_babak_idx = babak_idx
+            babak_start_frame = frame
+
+        babak_aktif = babak_list[babak_idx]["title"]
         bg_idx = babak_idx % len(bgs)
         canvas = bgs[bg_idx].copy()
-        canvas.alpha_composite(plant, (20, 1020))
-        canvas.alpha_composite(plant, (820, 1020))
 
-        if seg_idx != cached_seg_idx:
+        if seg_idx != cached_seg_idx or babak_idx != cached_babak_idx:
             cached_seg_idx = seg_idx
-            group_start = (seg_idx // 3) * 3
-            poin_slice = all_phrases[group_start : group_start + 3]
+            win_start = min(max(0, len(all_phrases) - 3), (seg_idx // 3) * 3)
+            poin_slice = all_phrases[win_start : win_start + 3]
             cached_pill = make_dynamic_pill(babak_aktif)
-            cached_win = make_dynamic_window_card(judul_utama, babak_aktif, poin_slice, seg_idx - group_start)
+            cached_win = make_dynamic_window_card(judul_utama, babak_aktif, poin_slice, seg_idx - win_start)
+            cached_easel = make_dynamic_easel(babak_aktif, all_phrases[seg_idx])
 
         canvas.alpha_composite(cached_pill, ((1080 - cached_pill.width) // 2, 140))
         canvas.alpha_composite(cached_win, ((1080 - cached_win.width) // 2, 245))
 
-        if active_seg:
-            pose_idx = (frame // 12) % len(char_poses)
-            bounce_y = -4 if (frame // 12) % 2 == 0 else 0
-        else:
-            pose_idx = 1 if len(char_poses) > 1 else 0
-            bounce_y = 0
+        frames_in_babak = frame - babak_start_frame
+        is_problem_scene = any(k in babak_aktif.lower() for k in ["masalah", "konflik", "tantangan", "kaget"])
 
-        char_img = char_poses[pose_idx]
-        canvas.alpha_composite(char_img, ((1080 - char_img.width) // 2, 1440 - char_img.height + bounce_y))
+        if babak_idx % 2 == 0:
+            # --- MODE DUDUK: Karakter bergerak bebas di belakang Meja & Laptop statis ---
+            canvas.alpha_composite(plant, (20, 1020))
+            canvas.alpha_composite(plant, (820, 1020))
+
+            if active_seg:
+                c_idx = (frame // 9) % len(char_duduk)
+                bob = -4 if (frame // 9) % 2 == 0 else 0
+            else:
+                c_idx = 2
+                bob = 0
+            c_img = char_duduk[c_idx]
+            canvas.alpha_composite(c_img, (210, FLOOR_Y - c_img.height + 25 + bob))
+
+            dx = (1080 - static_desk.width) // 2
+            dy = FLOOR_Y - static_desk.height + 10
+            canvas.alpha_composite(static_desk, (dx, dy))
+        else:
+            # --- MODE BERJALAN SAMPING -> BERDIRI PRESENTASI / EKSPRESI KAGET ---
+            canvas.alpha_composite(plant, (30, 1020))
+            canvas.alpha_composite(cached_easel, (570, FLOOR_Y - 515))
+
+            if frames_in_babak < 45 and walk_right:
+                prog = frames_in_babak / 45.0
+                wx = int(40 + prog * 190)
+                wf = walk_right[(frames_in_babak // 4) % len(walk_right)]
+                canvas.alpha_composite(wf, (wx, FLOOR_Y - wf.height + 35))
+            else:
+                active_pool = stand_ekspresi if (is_problem_scene and stand_ekspresi) else stand_presentasi
+                if active_seg:
+                    s_idx = (frame // 10) % len(active_pool)
+                    bob = -4 if (frame // 10) % 2 == 0 else 0
+                else:
+                    s_idx = 0
+                    bob = 0
+                sf = active_pool[s_idx]
+                canvas.alpha_composite(sf, (230, FLOOR_Y - sf.height + 35 + bob))
 
         if active_seg:
             dur = max(0.1, active_seg["end"] - active_seg["start"])
@@ -250,7 +324,7 @@ def main():
         out_path = os.path.join(TEMP_DIR, f"frame_{frame:04d}.jpg")
         canvas.convert("RGB").save(out_path, quality=92)
 
-    print("Seluruh frame selesai dirender!")
+    print("Selesai! Seluruh skrip utama telah disinkronkan permanen dengan 80 sprite bersih.")
 
 if __name__ == "__main__":
     main()
