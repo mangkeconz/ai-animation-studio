@@ -1,0 +1,25 @@
+{
+  "judul_utama": "JIKA 1 HARI PRESIDEN INDONESIA DIGANTIKAN AI",
+  "babak": [
+    {
+      "start": 0.0,
+      "end": 15.0,
+      "title": "PEMBUKA & PENGANDAIAN"
+    },
+    {
+      "start": 15.0,
+      "end": 30.0,
+      "title": "PAGI HARI: KEMACETAN & BIROKRASI"
+    },
+    {
+      "start": 30.0,
+      "end": 45.0,
+      "title": "SIANG HARI: ANGGARAN & DILEMA EMPATI"
+    },
+    {
+      "start": 45.0,
+      "end": 60.0,
+      "title": "KESIMPULAN & PENUTUP"
+    }
+  ]
+}

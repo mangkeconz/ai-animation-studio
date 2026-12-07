@@ -1,0 +1,1813 @@
+{
+  "root_files": [],
+  "subfolders": {
+    "main-characters\\01_sheets": [
+      {
+        "file": "mangkecon_raw.png",
+        "size": "1536x1024",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "spritereference_raw_white.png",
+        "size": "1536x1024",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "spritereference_transparent.png",
+        "size": "1536x1024",
+        "alpha": "Transparan"
+      }
+    ],
+    "main-characters\\02_sprites_transparent\\expressions": [
+      {
+        "file": "mang_kecon_expressions_001.png",
+        "size": "112x119",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_002.png",
+        "size": "116x122",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_003.png",
+        "size": "114x121",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_004.png",
+        "size": "116x121",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_005.png",
+        "size": "115x120",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_006.png",
+        "size": "101x111",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_007.png",
+        "size": "115x119",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_008.png",
+        "size": "114x119",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_009.png",
+        "size": "115x117",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_010.png",
+        "size": "113x115",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_011.png",
+        "size": "112x116",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_012.png",
+        "size": "99x107",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_013.png",
+        "size": "112x116",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_014.png",
+        "size": "112x111",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_015.png",
+        "size": "109x109",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_016.png",
+        "size": "110x110",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_017.png",
+        "size": "109x110",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_expressions_018.png",
+        "size": "92x101",
+        "alpha": "Transparan"
+      }
+    ],
+    "main-characters\\02_sprites_transparent\\parts_and_sleep": [
+      {
+        "file": "mang_kecon_parts_and_sleep_001.png",
+        "size": "38x23",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_002.png",
+        "size": "39x23",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_003.png",
+        "size": "38x23",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_004.png",
+        "size": "37x22",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_005.png",
+        "size": "28x20",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_006.png",
+        "size": "56x25",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_007.png",
+        "size": "29x20",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_008.png",
+        "size": "30x21",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_009.png",
+        "size": "28x25",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_010.png",
+        "size": "32x20",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_011.png",
+        "size": "27x24",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_012.png",
+        "size": "30x21",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_013.png",
+        "size": "31x20",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_014.png",
+        "size": "29x20",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_015.png",
+        "size": "26x25",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_016.png",
+        "size": "31x19",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_017.png",
+        "size": "33x37",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_018.png",
+        "size": "29x20",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_019.png",
+        "size": "34x37",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_020.png",
+        "size": "32x21",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_021.png",
+        "size": "32x36",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_022.png",
+        "size": "34x35",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_023.png",
+        "size": "33x21",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_024.png",
+        "size": "39x60",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_025.png",
+        "size": "41x59",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_026.png",
+        "size": "38x59",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_027.png",
+        "size": "37x58",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_028.png",
+        "size": "40x59",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_029.png",
+        "size": "43x58",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_030.png",
+        "size": "55x57",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_031.png",
+        "size": "39x60",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_032.png",
+        "size": "39x48",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_033.png",
+        "size": "41x65",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_034.png",
+        "size": "51x63",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_035.png",
+        "size": "44x63",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_036.png",
+        "size": "42x61",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_037.png",
+        "size": "44x60",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_038.png",
+        "size": "82x86",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_039.png",
+        "size": "37x24",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_040.png",
+        "size": "98x40",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_041.png",
+        "size": "37x22",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_042.png",
+        "size": "27x25",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_043.png",
+        "size": "29x26",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_044.png",
+        "size": "28x27",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_045.png",
+        "size": "33x29",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_046.png",
+        "size": "43x33",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_047.png",
+        "size": "41x35",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_048.png",
+        "size": "37x32",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_049.png",
+        "size": "44x28",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_050.png",
+        "size": "35x28",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_051.png",
+        "size": "38x27",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_052.png",
+        "size": "41x27",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_053.png",
+        "size": "37x28",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_054.png",
+        "size": "35x58",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_055.png",
+        "size": "35x54",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_056.png",
+        "size": "35x53",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_057.png",
+        "size": "38x51",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_058.png",
+        "size": "38x58",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_059.png",
+        "size": "40x56",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_060.png",
+        "size": "44x52",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_061.png",
+        "size": "37x61",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_062.png",
+        "size": "39x56",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_063.png",
+        "size": "37x57",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_064.png",
+        "size": "34x56",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_065.png",
+        "size": "32x53",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_066.png",
+        "size": "43x51",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_067.png",
+        "size": "74x59",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_068.png",
+        "size": "162x182",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_069.png",
+        "size": "98x173",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_070.png",
+        "size": "98x46",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_071.png",
+        "size": "73x36",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_072.png",
+        "size": "31x18",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_073.png",
+        "size": "31x21",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_074.png",
+        "size": "30x20",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_075.png",
+        "size": "28x20",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_076.png",
+        "size": "33x26",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_077.png",
+        "size": "33x22",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_078.png",
+        "size": "40x26",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_079.png",
+        "size": "37x31",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_080.png",
+        "size": "39x27",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_081.png",
+        "size": "44x47",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_082.png",
+        "size": "36x43",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_083.png",
+        "size": "41x37",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_084.png",
+        "size": "54x34",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_085.png",
+        "size": "33x55",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_086.png",
+        "size": "39x54",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_087.png",
+        "size": "36x57",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_088.png",
+        "size": "39x61",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_089.png",
+        "size": "40x59",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_090.png",
+        "size": "38x57",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_091.png",
+        "size": "41x54",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_092.png",
+        "size": "37x48",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_093.png",
+        "size": "36x47",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_094.png",
+        "size": "79x96",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_095.png",
+        "size": "67x52",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_096.png",
+        "size": "57x93",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_097.png",
+        "size": "44x97",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_098.png",
+        "size": "41x95",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_099.png",
+        "size": "52x93",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_100.png",
+        "size": "55x95",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_101.png",
+        "size": "62x91",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_102.png",
+        "size": "56x93",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_103.png",
+        "size": "56x97",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_104.png",
+        "size": "53x76",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_105.png",
+        "size": "50x84",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_106.png",
+        "size": "48x73",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_107.png",
+        "size": "44x70",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_108.png",
+        "size": "42x70",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_109.png",
+        "size": "41x54",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_110.png",
+        "size": "48x63",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_111.png",
+        "size": "58x74",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_112.png",
+        "size": "107x81",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_113.png",
+        "size": "234x99",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_114.png",
+        "size": "25x29",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_115.png",
+        "size": "36x42",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_116.png",
+        "size": "82x83",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_117.png",
+        "size": "89x90",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_118.png",
+        "size": "84x89",
+        "alpha": "Transparan"
+      }
+    ],
+    "main-characters\\02_sprites_transparent\\poses_action_sit": [
+      {
+        "file": "mang_kecon_poses_action_sit_001.png",
+        "size": "110x195",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_002.png",
+        "size": "112x156",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_003.png",
+        "size": "98x188",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_004.png",
+        "size": "124x189",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_005.png",
+        "size": "105x188",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_006.png",
+        "size": "114x183",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_007.png",
+        "size": "99x155",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_008.png",
+        "size": "112x144",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_009.png",
+        "size": "95x161",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_010.png",
+        "size": "102x149",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_011.png",
+        "size": "106x182",
+        "alpha": "Transparan"
+      }
+    ],
+    "main-characters\\02_sprites_transparent\\poses_walk_run": [
+      {
+        "file": "mang_kecon_poses_walk_run_001.png",
+        "size": "107x188",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_002.png",
+        "size": "85x185",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_003.png",
+        "size": "230x190",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_004.png",
+        "size": "81x185",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_005.png",
+        "size": "131x189",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_006.png",
+        "size": "183x201",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_007.png",
+        "size": "118x190",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_008.png",
+        "size": "102x182",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_009.png",
+        "size": "96x177",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_010.png",
+        "size": "85x174",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_011.png",
+        "size": "99x172",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_012.png",
+        "size": "108x174",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_013.png",
+        "size": "102x167",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_014.png",
+        "size": "91x172",
+        "alpha": "Transparan"
+      }
+    ],
+    "main-characters\\02_sprites_transparent\\turnaround": [
+      {
+        "file": "mang_kecon_turnaround_001.png",
+        "size": "182x282",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_turnaround_002.png",
+        "size": "149x283",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_turnaround_003.png",
+        "size": "112x281",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_turnaround_004.png",
+        "size": "152x281",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mang_kecon_turnaround_005.png",
+        "size": "162x281",
+        "alpha": "Transparan"
+      }
+    ],
+    "main-characters\\03_sprites_raw\\expressions": [
+      {
+        "file": "mang_kecon_expressions_001.png",
+        "size": "112x119",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_002.png",
+        "size": "116x122",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_003.png",
+        "size": "114x121",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_004.png",
+        "size": "116x121",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_005.png",
+        "size": "115x120",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_006.png",
+        "size": "101x111",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_007.png",
+        "size": "115x119",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_008.png",
+        "size": "114x119",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_009.png",
+        "size": "115x117",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_010.png",
+        "size": "113x115",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_011.png",
+        "size": "112x116",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_012.png",
+        "size": "99x107",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_013.png",
+        "size": "112x116",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_014.png",
+        "size": "112x111",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_015.png",
+        "size": "109x109",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_016.png",
+        "size": "110x110",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_017.png",
+        "size": "109x110",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_expressions_018.png",
+        "size": "92x101",
+        "alpha": "Solid/Opaque"
+      }
+    ],
+    "main-characters\\03_sprites_raw\\parts_and_sleep": [
+      {
+        "file": "mang_kecon_parts_and_sleep_001.png",
+        "size": "38x23",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_002.png",
+        "size": "39x23",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_003.png",
+        "size": "38x23",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_004.png",
+        "size": "37x22",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_005.png",
+        "size": "28x20",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_006.png",
+        "size": "56x25",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_007.png",
+        "size": "29x20",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_008.png",
+        "size": "30x21",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_009.png",
+        "size": "28x25",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_010.png",
+        "size": "32x20",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_011.png",
+        "size": "27x24",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_012.png",
+        "size": "30x21",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_013.png",
+        "size": "31x20",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_014.png",
+        "size": "29x20",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_015.png",
+        "size": "26x25",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_016.png",
+        "size": "31x19",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_017.png",
+        "size": "33x37",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_018.png",
+        "size": "29x20",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_019.png",
+        "size": "34x37",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_020.png",
+        "size": "32x21",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_021.png",
+        "size": "32x36",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_022.png",
+        "size": "34x35",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_023.png",
+        "size": "33x21",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_024.png",
+        "size": "39x60",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_025.png",
+        "size": "41x59",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_026.png",
+        "size": "38x59",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_027.png",
+        "size": "37x58",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_028.png",
+        "size": "40x59",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_029.png",
+        "size": "43x58",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_030.png",
+        "size": "55x57",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_031.png",
+        "size": "39x60",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_032.png",
+        "size": "39x48",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_033.png",
+        "size": "41x65",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_034.png",
+        "size": "51x63",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_035.png",
+        "size": "44x63",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_036.png",
+        "size": "42x61",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_037.png",
+        "size": "44x60",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_038.png",
+        "size": "82x86",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_039.png",
+        "size": "37x24",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_040.png",
+        "size": "98x40",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_041.png",
+        "size": "37x22",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_042.png",
+        "size": "27x25",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_043.png",
+        "size": "29x26",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_044.png",
+        "size": "28x27",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_045.png",
+        "size": "33x29",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_046.png",
+        "size": "43x33",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_047.png",
+        "size": "41x35",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_048.png",
+        "size": "37x32",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_049.png",
+        "size": "44x28",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_050.png",
+        "size": "35x28",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_051.png",
+        "size": "38x27",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_052.png",
+        "size": "41x27",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_053.png",
+        "size": "37x28",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_054.png",
+        "size": "35x58",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_055.png",
+        "size": "35x54",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_056.png",
+        "size": "35x53",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_057.png",
+        "size": "38x51",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_058.png",
+        "size": "38x58",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_059.png",
+        "size": "40x56",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_060.png",
+        "size": "44x52",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_061.png",
+        "size": "37x61",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_062.png",
+        "size": "39x56",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_063.png",
+        "size": "37x57",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_064.png",
+        "size": "34x56",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_065.png",
+        "size": "32x53",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_066.png",
+        "size": "43x51",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_067.png",
+        "size": "74x59",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_068.png",
+        "size": "162x182",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_069.png",
+        "size": "98x173",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_070.png",
+        "size": "98x46",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_071.png",
+        "size": "73x36",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_072.png",
+        "size": "31x18",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_073.png",
+        "size": "31x21",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_074.png",
+        "size": "30x20",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_075.png",
+        "size": "28x20",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_076.png",
+        "size": "33x26",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_077.png",
+        "size": "33x22",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_078.png",
+        "size": "40x26",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_079.png",
+        "size": "37x31",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_080.png",
+        "size": "39x27",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_081.png",
+        "size": "44x47",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_082.png",
+        "size": "36x43",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_083.png",
+        "size": "41x37",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_084.png",
+        "size": "54x34",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_085.png",
+        "size": "33x55",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_086.png",
+        "size": "39x54",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_087.png",
+        "size": "36x57",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_088.png",
+        "size": "39x61",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_089.png",
+        "size": "40x59",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_090.png",
+        "size": "38x57",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_091.png",
+        "size": "41x54",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_092.png",
+        "size": "37x48",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_093.png",
+        "size": "36x47",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_094.png",
+        "size": "79x96",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_095.png",
+        "size": "67x52",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_096.png",
+        "size": "57x93",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_097.png",
+        "size": "44x97",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_098.png",
+        "size": "41x95",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_099.png",
+        "size": "52x93",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_100.png",
+        "size": "55x95",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_101.png",
+        "size": "62x91",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_102.png",
+        "size": "56x93",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_103.png",
+        "size": "56x97",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_104.png",
+        "size": "53x76",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_105.png",
+        "size": "50x84",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_106.png",
+        "size": "48x73",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_107.png",
+        "size": "44x70",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_108.png",
+        "size": "42x70",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_109.png",
+        "size": "41x54",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_110.png",
+        "size": "48x63",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_111.png",
+        "size": "58x74",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_112.png",
+        "size": "107x81",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_113.png",
+        "size": "234x99",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_114.png",
+        "size": "25x29",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_115.png",
+        "size": "36x42",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_116.png",
+        "size": "82x83",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_117.png",
+        "size": "89x90",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_parts_and_sleep_118.png",
+        "size": "84x89",
+        "alpha": "Solid/Opaque"
+      }
+    ],
+    "main-characters\\03_sprites_raw\\poses_action_sit": [
+      {
+        "file": "mang_kecon_poses_action_sit_001.png",
+        "size": "110x195",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_002.png",
+        "size": "112x156",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_003.png",
+        "size": "98x188",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_004.png",
+        "size": "124x189",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_005.png",
+        "size": "105x188",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_006.png",
+        "size": "114x183",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_007.png",
+        "size": "99x155",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_008.png",
+        "size": "112x144",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_009.png",
+        "size": "95x161",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_010.png",
+        "size": "102x149",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_action_sit_011.png",
+        "size": "106x182",
+        "alpha": "Solid/Opaque"
+      }
+    ],
+    "main-characters\\03_sprites_raw\\poses_walk_run": [
+      {
+        "file": "mang_kecon_poses_walk_run_001.png",
+        "size": "107x188",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_002.png",
+        "size": "85x185",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_003.png",
+        "size": "230x190",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_004.png",
+        "size": "81x185",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_005.png",
+        "size": "131x189",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_006.png",
+        "size": "183x201",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_007.png",
+        "size": "118x190",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_008.png",
+        "size": "102x182",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_009.png",
+        "size": "96x177",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_010.png",
+        "size": "85x174",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_011.png",
+        "size": "99x172",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_012.png",
+        "size": "108x174",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_013.png",
+        "size": "102x167",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_poses_walk_run_014.png",
+        "size": "91x172",
+        "alpha": "Solid/Opaque"
+      }
+    ],
+    "main-characters\\03_sprites_raw\\turnaround": [
+      {
+        "file": "mang_kecon_turnaround_001.png",
+        "size": "182x282",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_turnaround_002.png",
+        "size": "149x283",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_turnaround_003.png",
+        "size": "112x281",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_turnaround_004.png",
+        "size": "152x281",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "mang_kecon_turnaround_005.png",
+        "size": "162x281",
+        "alpha": "Solid/Opaque"
+      }
+    ],
+    "office-background\\backgrounds": [
+      {
+        "file": "office_room_empty.png",
+        "size": "1376x768",
+        "alpha": "Solid/Opaque"
+      }
+    ],
+    "office-background\\raw": [
+      {
+        "file": "office_scene_full.png",
+        "size": "1024x571",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "sheet_furniture_raw.png",
+        "size": "1376x768",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "sheet_plants_raw.png",
+        "size": "1376x768",
+        "alpha": "Solid/Opaque"
+      },
+      {
+        "file": "sheet_props_raw.png",
+        "size": "1376x768",
+        "alpha": "Solid/Opaque"
+      }
+    ],
+    "office-background\\sprites": [
+      {
+        "file": "bingkai_foto_meja.png",
+        "size": "199x246",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "kaktus_mini.png",
+        "size": "120x146",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "kursi_kantor.png",
+        "size": "247x370",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "laci_kecil.png",
+        "size": "233x255",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "laptop.png",
+        "size": "327x307",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "lukisan_dinding.png",
+        "size": "214x330",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "meja_kerja.png",
+        "size": "504x382",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "mug.png",
+        "size": "148x164",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "rak_buku.png",
+        "size": "251x478",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "rak_dinding.png",
+        "size": "366x168",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "tanaman_gantung.png",
+        "size": "184x317",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "tanaman_lidah_mertua.png",
+        "size": "177x401",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "tanaman_monstera.png",
+        "size": "299x409",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "tanaman_pohon_pojok.png",
+        "size": "389x627",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "tempat_pensil.png",
+        "size": "184x242",
+        "alpha": "Transparan"
+      },
+      {
+        "file": "tumpukan_buku.png",
+        "size": "325x218",
+        "alpha": "Transparan"
+      }
+    ]
+  }
+}

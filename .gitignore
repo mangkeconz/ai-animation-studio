@@ -1,10 +1,10 @@
-﻿.venv/
+.venv/
 __pycache__/
 *.pyc
-render/
+remotion-studio/node_modules/
+remotion-studio/.remotion/
+remotion-studio/public/assets
+remotion-studio/public/audio
+render/*.mp4
 audio/*.mp3
-audio/*.srt
-audio/*.json
-assets/*.blend1
-.DS_Store
-Thumbs.db
+audio/*.wav

@@ -1,0 +1,107 @@
+{
+  "backgrounds": [
+    {
+      "file": "backgrounds/office_room_empty.png",
+      "width": 1376,
+      "height": 768
+    }
+  ],
+  "sprites": [
+    {
+      "name": "bingkai_foto_meja",
+      "file": "sprites/bingkai_foto_meja.png",
+      "width": 199,
+      "height": 246
+    },
+    {
+      "name": "kaktus_mini",
+      "file": "sprites/kaktus_mini.png",
+      "width": 120,
+      "height": 146
+    },
+    {
+      "name": "kursi_kantor",
+      "file": "sprites/kursi_kantor.png",
+      "width": 247,
+      "height": 370
+    },
+    {
+      "name": "laci_kecil",
+      "file": "sprites/laci_kecil.png",
+      "width": 233,
+      "height": 255
+    },
+    {
+      "name": "laptop",
+      "file": "sprites/laptop.png",
+      "width": 327,
+      "height": 307
+    },
+    {
+      "name": "lukisan_dinding",
+      "file": "sprites/lukisan_dinding.png",
+      "width": 214,
+      "height": 330
+    },
+    {
+      "name": "meja_kerja",
+      "file": "sprites/meja_kerja.png",
+      "width": 504,
+      "height": 382
+    },
+    {
+      "name": "mug",
+      "file": "sprites/mug.png",
+      "width": 148,
+      "height": 164
+    },
+    {
+      "name": "rak_buku",
+      "file": "sprites/rak_buku.png",
+      "width": 251,
+      "height": 478
+    },
+    {
+      "name": "rak_dinding",
+      "file": "sprites/rak_dinding.png",
+      "width": 366,
+      "height": 168
+    },
+    {
+      "name": "tanaman_gantung",
+      "file": "sprites/tanaman_gantung.png",
+      "width": 184,
+      "height": 317
+    },
+    {
+      "name": "tanaman_lidah_mertua",
+      "file": "sprites/tanaman_lidah_mertua.png",
+      "width": 177,
+      "height": 401
+    },
+    {
+      "name": "tanaman_monstera",
+      "file": "sprites/tanaman_monstera.png",
+      "width": 299,
+      "height": 409
+    },
+    {
+      "name": "tanaman_pohon_pojok",
+      "file": "sprites/tanaman_pohon_pojok.png",
+      "width": 389,
+      "height": 627
+    },
+    {
+      "name": "tempat_pensil",
+      "file": "sprites/tempat_pensil.png",
+      "width": 184,
+      "height": 242
+    },
+    {
+      "name": "tumpukan_buku",
+      "file": "sprites/tumpukan_buku.png",
+      "width": 325,
+      "height": 218
+    }
+  ]
+}

@@ -6,6 +6,9 @@
     "default_props_dir": "C:\\Users\\Lenovo\\Projects\\animasi-ai-mang-kecon\\assets\\elements\\props",
     "default_ui_dir": "C:\\Users\\Lenovo\\Projects\\animasi-ai-mang-kecon\\assets\\elements\\ui_cards",
     "narasi_file": "C:\\Users\\Lenovo\\Projects\\animasi-ai-mang-kecon\\narasi.txt",
+    "char_sprites_dir": "C:\\Users\\Lenovo\\Projects\\animasi-ai-mang-kecon\\assets\\elements\\main-characters\\02_sprites_transparent",
+    "office_bg_dir": "C:\\Users\\Lenovo\\Projects\\animasi-ai-mang-kecon\\assets\\elements\\office-background\\backgrounds",
+    "office_sprites_dir": "C:\\Users\\Lenovo\\Projects\\animasi-ai-mang-kecon\\assets\\elements\\office-background\\sprites",
     "voice": "id-ID-ArdiNeural",
     "fps": 30,
     "resolution": [1080, 1920]
